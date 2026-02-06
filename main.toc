@@ -1,0 +1,24 @@
+\babel@toc {english}{}\relax 
+\babel@toc {french}{}\relax 
+\select@language {french}
+\select@language {french}
+\select@language {french}
+\select@language {french}
+\select@language {french}
+\select@language {french}
+\select@language {french}
+\contentsline {chapter}{General Introduction}{1}{}%
+\select@language {french}
+\contentsline {chapter}{\numberline {\textLR {1}}\bgroup \beginL \latintext Chapter 1\endL \egroup }{2}{}%
+\contentsline {section}{\numberline {\filterminitoc {1.}1}Section 1}{3}{}%
+\contentsline {subsection}{\numberline {\if@rl \I {1.1.1}\else \textLR {1.1.1}\fi }Subsection 1}{3}{}%
+\contentsline {subsection}{\numberline {\if@rl \I {2.1.1}\else \textLR {1.1.2}\fi }Subsection 2}{3}{}%
+\contentsline {section}{\numberline {\filterminitoc {1.}2}Section 2 }{3}{}%
+\contentsline {section}{\numberline {\filterminitoc {1.}3}Images}{3}{}%
+\contentsline {section}{\numberline {\filterminitoc {1.}4}Tableaux}{3}{}%
+\select@language {french}
+\contentsline {chapter}{General Conclusion}{5}{}%
+\select@language {french}
+\contentsline {chapter}{Bibliography}{6}{}%
+\babel@toc {english}{}\relax 
+\babel@toc {french}{}\relax 
